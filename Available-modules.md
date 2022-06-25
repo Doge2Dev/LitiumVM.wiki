@@ -53,3 +53,10 @@ Module for some window stuff lol
 
  - litwindow.screenMode
  - litwindow.popup
+
+## Litsavesystem
+
+Module for do saving and loading data stuff
+
+ - litsave.newSave
+ - litsave.loadSave
