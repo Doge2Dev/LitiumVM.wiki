@@ -111,6 +111,13 @@ Clear the screen content
 litgraphics.clearScreen()
 ```
 
+#### Example
+```lua
+function render()
+    litgraphics.clearScreen()
+end
+```
+
 # litgraphics.loadPallete()
 
 Set a color pallete table.
