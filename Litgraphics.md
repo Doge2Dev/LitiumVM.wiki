@@ -47,6 +47,7 @@ end
 
 # litgraphics.newText()
 
+**Usage:**
 ```lua
 litgraphics.newText(textStr, textPosX, textPosY, fontSize, textColor, bgcolor)
 ```
@@ -59,3 +60,11 @@ textPosY | The text position in Y
 FontSize | The size of the characters
 textColor | The color of the character of the
 bgColor | The background color of characters
+
+#### **Example** : 
+```lua
+function render()
+    -- Create a text "Hello World" at position 90x and 90y with color 3 (WHITE) and background color 1 (TRANSPARENT')
+    litgraphics.newText("hello world", 90, 90, 8, 3, 1)
+end
+```
