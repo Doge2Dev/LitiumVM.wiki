@@ -54,7 +54,7 @@ Module for some window stuff lol
  - litwindow.screenMode
  - litwindow.popup
 
-## Litsavesystem
+## Litsavesystem **[Available since 0.0.2 - Blue Garnet]**
 
 Module for do saving and loading data stuff
 
