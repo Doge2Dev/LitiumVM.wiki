@@ -24,6 +24,9 @@ Module to handle sound stuff
 
 * litsound.newWave
 * litsound.playTrack
+* litsound.newWaveFrequency
+* litsound:pause()
+* litsound:resume()
 
 ## Litgame
 
