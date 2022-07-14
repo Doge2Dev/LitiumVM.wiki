@@ -99,8 +99,18 @@ These functions control everything about the module
 ## litsound:pause()
 Pause the current song
 
+### Example :
+```lua
+litsound:pause()
+```
+
 ## litsound:resume()
 Resume the current song
+
+### Example :
+```lua
+litsound:resume()
+```
 
 # [Subtopic] - Creating a song table
 To create a song table first initialize it
